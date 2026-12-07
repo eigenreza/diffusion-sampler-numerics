@@ -1,0 +1,1274 @@
+{
+ "bound_sharpness": {
+  "ve_G2": {
+   "budgets": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+   ],
+   "lower_bound_over_widths": [
+    0.375307,
+    0.0938284,
+    0.0234575,
+    0.00586446,
+    0.00146614,
+    0.000366538,
+    9.16356e-05,
+    2.29091e-05,
+    5.72733e-06,
+    1.43184e-06,
+    3.5732e-07,
+    4.16539e-08
+   ],
+   "upper_bound_over_widths": [
+    0.981747,
+    0.357168,
+    0.183722,
+    0.0902658,
+    0.045256,
+    0.0226433,
+    0.0113236,
+    0.00566135,
+    0.0028307,
+    0.00141536,
+    0.000707678,
+    0.000353839
+   ],
+   "upper_bound_over_worst": [
+    2.18674,
+    1.36017,
+    1.28366,
+    1.21017,
+    1.18933,
+    1.17843,
+    1.17288,
+    1.16993,
+    1.16852,
+    1.16782,
+    1.16746,
+    1.16729
+   ],
+   "worst_case": [
+    0.448954,
+    0.26259,
+    0.143123,
+    0.0745897,
+    0.0380518,
+    0.0192148,
+    0.00965453,
+    0.00483904,
+    0.00242246,
+    0.00121197,
+    0.000606168,
+    0.00030313
+   ],
+   "worst_over_lower_bound": [
+    1.19608,
+    2.79832,
+    6.10084,
+    12.718,
+    25.9522,
+    52.4197,
+    105.354,
+    211.222,
+    422.957,
+    846.428,
+    1693.37,
+    3387.25
+   ]
+  },
+  "ve_G3": {
+   "budgets": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+   ],
+   "lower_bound_over_widths": [
+    0.0469146,
+    0.00586446,
+    0.000733072,
+    9.16356e-05,
+    1.14546e-05,
+    1.43184e-06,
+    1.41012e-07,
+    2.76406e-09,
+    4.33653e-11,
+    6.77626e-13,
+    1.05879e-14,
+    1.65436e-16
+   ],
+   "upper_bound_over_widths": [
+    0.573428,
+    0.249734,
+    0.126676,
+    0.063559,
+    0.0318069,
+    0.015898,
+    0.00794941,
+    0.00397471,
+    0.00198735,
+    0.000993674,
+    0.000496837,
+    0.000248418
+   ],
+   "upper_bound_over_worst": [
+    1.64809,
+    1.31266,
+    1.26298,
+    1.23426,
+    1.21909,
+    1.21063,
+    1.2067,
+    1.20471,
+    1.20371,
+    1.20321,
+    1.20297,
+    1.20284
+   ],
+   "worst_case": [
+    0.347936,
+    0.19025,
+    0.100299,
+    0.0514955,
+    0.0260908,
+    0.0131319,
+    0.00658772,
+    0.00329931,
+    0.00165102,
+    0.00082585,
+    0.00041301,
+    0.000206526
+   ],
+   "worst_over_lower_bound": [
+    7.41563,
+    32.4388,
+    136.812,
+    561.938,
+    2277.7,
+    9171.24,
+    36806.5,
+    147469.0,
+    590365.0,
+    2362440.0,
+    9451690.0,
+    37810700.0
+   ]
+  },
+  "ve_G4": {
+   "budgets": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+   ],
+   "lower_bound_over_widths": [
+    0.00586446,
+    0.000366538,
+    2.29091e-05,
+    1.43184e-06,
+    4.16539e-08,
+    1.73427e-10,
+    6.77626e-13,
+    2.64698e-15,
+    1.03398e-17,
+    4.03897e-20,
+    1.57772e-22,
+    6.16298e-25
+   ],
+   "upper_bound_over_widths": [
+    0.470102,
+    0.240507,
+    0.117113,
+    0.0586954,
+    0.029365,
+    0.0146847,
+    0.00734261,
+    0.00367134,
+    0.00183567,
+    0.000917837,
+    0.000458918,
+    0.000229459
+   ],
+   "upper_bound_over_worst": [
+    1.45879,
+    1.37922,
+    1.28096,
+    1.25374,
+    1.23956,
+    1.23235,
+    1.22871,
+    1.22688,
+    1.22596,
+    1.22551,
+    1.22528,
+    1.22516
+   ],
+   "worst_case": [
+    0.322255,
+    0.174379,
+    0.0914264,
+    0.0468164,
+    0.0236898,
+    0.011916,
+    0.00597588,
+    0.00299242,
+    0.00149733,
+    0.000748946,
+    0.000374543,
+    0.000187289
+   ],
+   "worst_over_lower_bound": [
+    54.9464,
+    475.721,
+    3990.71,
+    32696.2,
+    264716.0,
+    2130440.0,
+    17094700.0,
+    136962000.0,
+    1096520000.0,
+    8775450000.0,
+    70216700000.0,
+    561787000000.0
+   ]
+  },
+  "ve_U0": {
+   "budgets": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+   ],
+   "lower_bound_over_widths": [
+    0.900496,
+    0.803884,
+    0.628609,
+    0.375307,
+    0.187655,
+    0.0938284,
+    0.0469146,
+    0.0234575,
+    0.0117288,
+    0.00586446,
+    0.00293225,
+    0.00146614
+   ],
+   "upper_bound_over_widths": [
+    7.85398,
+    3.92699,
+    1.96349,
+    0.981747,
+    0.490873,
+    0.245436,
+    0.122718,
+    0.0613587,
+    0.0306791,
+    0.0153393,
+    0.0076694,
+    0.00383445
+   ],
+   "upper_bound_over_worst": [
+    8.72046,
+    4.87841,
+    3.08759,
+    2.40295,
+    2.20652,
+    2.11296,
+    2.05892,
+    2.03006,
+    2.01516,
+    2.00757,
+    2.0037,
+    2.00166
+   ],
+   "worst_case": [
+    0.900639,
+    0.804973,
+    0.635931,
+    0.40856,
+    0.222465,
+    0.116158,
+    0.0596029,
+    0.0302251,
+    0.0152242,
+    0.00764074,
+    0.00382763,
+    0.00191564
+   ],
+   "worst_over_lower_bound": [
+    0.29993,
+    0.536143,
+    0.847108,
+    1.08847,
+    1.18536,
+    1.23785,
+    1.27033,
+    1.28839,
+    1.29791,
+    1.30279,
+    1.30527,
+    1.30651
+   ]
+  },
+  "vp_G2": {
+   "budgets": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+   ],
+   "lower_bound_over_widths": [
+    0.0189898,
+    0.00699391,
+    0.00310834,
+    0.00150164,
+    0.000744087,
+    0.000371191,
+    0.000185487,
+    9.27297e-05,
+    4.63629e-05,
+    2.3181e-05,
+    1.15904e-05,
+    5.79515e-06
+   ],
+   "upper_bound_over_widths": [
+    0.295296,
+    0.146715,
+    0.0732408,
+    0.0366058,
+    0.0182993,
+    0.00914933,
+    0.00457459,
+    0.00228729,
+    0.00114364,
+    0.000571822,
+    0.000285911,
+    0.000142956
+   ],
+   "upper_bound_over_worst": [
+    1.64588,
+    1.56035,
+    1.52079,
+    1.50177,
+    1.4923,
+    1.48766,
+    1.48535,
+    1.4842,
+    1.48363,
+    1.48334,
+    1.4832,
+    1.48313
+   ],
+   "worst_case": [
+    0.179415,
+    0.0940271,
+    0.0481596,
+    0.0243751,
+    0.0122625,
+    0.00615013,
+    0.00307981,
+    0.00154109,
+    0.000770842,
+    0.000385495,
+    0.000192766,
+    9.63877e-05
+   ],
+   "worst_over_lower_bound": [
+    9.44747,
+    13.4426,
+    15.4936,
+    16.2323,
+    16.4794,
+    16.5678,
+    16.6027,
+    16.6179,
+    16.6249,
+    16.6283,
+    16.6299,
+    16.6307
+   ]
+  },
+  "vp_G3": {
+   "budgets": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+   ],
+   "lower_bound_over_widths": [
+    0.00458634,
+    0.00150164,
+    0.000525346,
+    0.000185487,
+    6.5568e-05,
+    2.3181e-05,
+    8.19561e-06,
+    2.89755e-06,
+    1.02443e-06,
+    3.61799e-07,
+    8.01652e-08,
+    1.11784e-08
+   ],
+   "upper_bound_over_widths": [
+    0.37292,
+    0.183066,
+    0.0909117,
+    0.0454059,
+    0.0226935,
+    0.011346,
+    0.00567282,
+    0.0028364,
+    0.0014182,
+    0.000709098,
+    0.000354549,
+    0.000177275
+   ],
+   "upper_bound_over_worst": [
+    1.79276,
+    1.66355,
+    1.60549,
+    1.5807,
+    1.56861,
+    1.56281,
+    1.55992,
+    1.5585,
+    1.55778,
+    1.55743,
+    1.55725,
+    1.55716
+   ],
+   "worst_case": [
+    0.208014,
+    0.110045,
+    0.0566253,
+    0.0287252,
+    0.0144673,
+    0.00725999,
+    0.00363661,
+    0.00181996,
+    0.000910394,
+    0.000455301,
+    0.000227676,
+    0.000113845
+   ],
+   "worst_over_lower_bound": [
+    45.3533,
+    73.2834,
+    107.782,
+    154.853,
+    220.628,
+    313.158,
+    443.68,
+    628.03,
+    888.574,
+    1256.92,
+    1777.75,
+    2514.27
+   ]
+  },
+  "vp_G4": {
+   "budgets": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+   ],
+   "lower_bound_over_widths": [
+    0.00150164,
+    0.000371191,
+    9.27297e-05,
+    2.3181e-05,
+    5.79515e-06,
+    1.44876e-06,
+    3.61799e-07,
+    4.25906e-08,
+    2.83011e-09,
+    1.77588e-10,
+    1.1102e-11,
+    6.93889e-13
+   ],
+   "upper_bound_over_widths": [
+    0.463556,
+    0.22401,
+    0.111075,
+    0.0554191,
+    0.0276876,
+    0.013842,
+    0.00692075,
+    0.00346035,
+    0.00173017,
+    0.000865085,
+    0.000432542,
+    0.000216271
+   ],
+   "upper_bound_over_worst": [
+    1.91548,
+    1.72989,
+    1.65745,
+    1.62557,
+    1.61028,
+    1.6031,
+    1.59958,
+    1.59783,
+    1.59697,
+    1.59653,
+    1.59632,
+    1.59621
+   ],
+   "worst_case": [
+    0.242005,
+    0.129494,
+    0.0670156,
+    0.0340921,
+    0.0171943,
+    0.00863448,
+    0.00432661,
+    0.00216565,
+    0.00108341,
+    0.000541852,
+    0.000270963,
+    0.000135491
+   ],
+   "worst_over_lower_bound": [
+    161.16,
+    348.843,
+    722.644,
+    1470.56,
+    2966.7,
+    5959.16,
+    11944.2,
+    23914.3,
+    47854.4,
+    95734.8,
+    191496.0,
+    383017.0
+   ]
+  },
+  "vp_U0": {
+   "budgets": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+   ],
+   "lower_bound_over_widths": [
+    0.128406,
+    0.0645044,
+    0.034137,
+    0.0189898,
+    0.0111934,
+    0.00699391,
+    0.00458634,
+    0.00310834,
+    0.00214852,
+    0.00150164,
+    0.00105549,
+    0.000744087
+   ],
+   "upper_bound_over_widths": [
+    0.335889,
+    0.168724,
+    0.0892886,
+    0.0496704,
+    0.0292762,
+    0.0182943,
+    0.0119957,
+    0.00812945,
+    0.00561945,
+    0.00392708,
+    0.00276019,
+    0.00194574
+   ],
+   "upper_bound_over_worst": [
+    1.6036,
+    1.53792,
+    1.58486,
+    1.73681,
+    2.02853,
+    2.44443,
+    2.47596,
+    2.49696,
+    2.50987,
+    2.51712,
+    2.52113,
+    2.52303
+   ],
+   "worst_case": [
+    0.209459,
+    0.109709,
+    0.0563385,
+    0.0285987,
+    0.0144322,
+    0.00748408,
+    0.00484486,
+    0.00325574,
+    0.00223894,
+    0.00156014,
+    0.00109482,
+    0.00077119
+   ],
+   "worst_over_lower_bound": [
+    1.63103,
+    1.70069,
+    1.65031,
+    1.50592,
+    1.28935,
+    1.06996,
+    1.05632,
+    1.04742,
+    1.042,
+    1.03896,
+    1.03725,
+    1.03639
+   ]
+  }
+ },
+ "numbers": {
+  "ComparatorEntries": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "16",
+   "what": "entries of the slope condition for the Heun scheme with midpoint noise coefficient"
+  },
+  "ComparatorErrorFirst": {
+   "source": "results/order/dial_vp_eta1.json",
+   "text": "2.6e-10",
+   "what": "size of the error at the first budget after the sign change"
+  },
+  "ComparatorErrorLast": {
+   "source": "results/order/dial_vp_eta1.json",
+   "text": "2.6e-12",
+   "what": "size of the error at the largest budget"
+  },
+  "ComparatorHold": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "15",
+   "what": "entries with an observed order of at least 1.8"
+  },
+  "ComparatorMax": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "2.09",
+   "what": "largest observed order among them"
+  },
+  "ComparatorMin": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "1.95",
+   "what": "smallest observed order among them"
+  },
+  "ComparatorSignFrom": {
+   "source": "results/order/dial_vp_eta1.json",
+   "text": "512",
+   "what": "budget before the last sign change"
+  },
+  "ComparatorSignTo": {
+   "source": "results/order/dial_vp_eta1.json",
+   "text": "1024",
+   "what": "budget after the last sign change"
+  },
+  "ComparatorSlopes": {
+   "source": "results/order/dial_vp_eta1.json",
+   "text": "0.99, 1.76, 1.91, 1.97",
+   "what": "local slopes after the last sign change, VP, Us, s = 1, variance"
+  },
+  "ConstEntries": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "46",
+   "what": "entries of the table of constants on the grid L"
+  },
+  "ConstFlat": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "29",
+   "what": "of these, the same to within two percent for the four stopping times"
+  },
+  "CrossBatchSize": {
+   "source": "results/order/mixture_monte_carlo.json",
+   "text": "50000",
+   "what": "samples per batch of the cross-check"
+  },
+  "CrossBatches": {
+   "source": "results/order/mixture_monte_carlo.json",
+   "text": "20",
+   "what": "batches of the cross-check"
+  },
+  "CrossInside": {
+   "source": "results/order/mixture_monte_carlo.json",
+   "text": "126",
+   "what": "expectations for which the recursion lies inside the 95 percent Monte Carlo interval"
+  },
+  "CrossTotal": {
+   "source": "results/order/mixture_monte_carlo.json",
+   "text": "128",
+   "what": "expectations compared"
+  },
+  "EntriesK": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "138",
+   "what": "worst-case entries with a fitted order on the grid K (three measures)"
+  },
+  "EntriesL": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "138",
+   "what": "worst-case entries with a fitted order on the grid L (three measures)"
+  },
+  "EqualGradedAheadVE": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "8",
+   "what": "of these, with the best graded grid ahead of the best grid L, VE"
+  },
+  "EqualGradedAheadVP": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "20",
+   "what": "of these, with the best graded grid ahead of the best grid L, VP"
+  },
+  "EqualRowsVE": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "20",
+   "what": "rows of the comparison at equal budgets, VE"
+  },
+  "EqualRowsVP": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "20",
+   "what": "rows of the comparison at equal budgets, VP"
+  },
+  "ExpEulerKLPoint": {
+   "source": "results/order/dial_vp_eta1.json",
+   "text": "below 1e-20",
+   "what": "Kullback-Leibler divergence at 64 evaluations on L, VP, eta = 1, exponential-euler-data, s = 0"
+  },
+  "ExpEulerKLWide": {
+   "source": "results/order/dial_vp_eta1.json",
+   "text": "0.0051",
+   "what": "Kullback-Leibler divergence at 64 evaluations on L, VP, eta = 1, exponential-euler-data, s = 1"
+  },
+  "GradedExceptions": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "22",
+   "what": "cases that leave the rule, Wasserstein-2 and variance together"
+  },
+  "GradedExceptionsAbove": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "20",
+   "what": "of these, with an observed order above the rule"
+  },
+  "GradedExceptionsBelow": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "2",
+   "what": "of these, with an observed order below the rule"
+  },
+  "GradedMeanAgree": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "23",
+   "what": "cases that agree with the rule, mean"
+  },
+  "GradedMeanCases": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "28",
+   "what": "cases with a mean error above rounding level"
+  },
+  "GradedSecondAgree": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "111",
+   "what": "cases that agree with the rule, second_moment"
+  },
+  "GradedSecondCases": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "120",
+   "what": "cases compared with the rule, second_moment"
+  },
+  "GradedVarianceAgree": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "112",
+   "what": "cases that agree with the rule, variance"
+  },
+  "GradedVarianceCases": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "120",
+   "what": "cases compared with the rule, variance"
+  },
+  "GradedWtwoAgree": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "106",
+   "what": "cases that agree with the rule, w2"
+  },
+  "GradedWtwoCases": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "120",
+   "what": "cases compared with the rule, w2"
+  },
+  "KeepsK": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "136",
+   "what": "of these, with the verdict keeps, grid K"
+  },
+  "KeepsL": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "138",
+   "what": "of these, with the verdict keeps, grid L"
+  },
+  "LawsonEulerFixedMax": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "0.999",
+   "what": "largest order at a fixed positive width on L, lawson-euler-data, Wasserstein-2"
+  },
+  "LawsonEulerFixedMin": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "0.961",
+   "what": "smallest order at a fixed positive width on L, lawson-euler-data, Wasserstein-2"
+  },
+  "LawsonEulerUsVE": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "0.03",
+   "what": "worst-case Wasserstein-2 order on Us, VE, eta = 1, lawson-euler-data"
+  },
+  "LawsonKLGrowthVE": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "1000",
+   "what": "growth of sqrt(KL) N / Lambda of Lawson-Euler in data form between the largest and the smallest stopping time, VE, eta = 1"
+  },
+  "LawsonKLPoint": {
+   "source": "results/order/dial_vp_eta1.json",
+   "text": "92",
+   "what": "Kullback-Leibler divergence at 64 evaluations on L, VP, eta = 1, lawson-euler-data, s = 0"
+  },
+  "LawsonKLWide": {
+   "source": "results/order/dial_vp_eta1.json",
+   "text": "0.94",
+   "what": "Kullback-Leibler divergence at 64 evaluations on L, VP, eta = 1, lawson-euler-data, s = 1"
+  },
+  "LawsonPlatenFixedMax": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "2.000",
+   "what": "largest order at a fixed positive width on L, lawson-platen2-data, Wasserstein-2"
+  },
+  "LawsonPlatenFixedMin": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "1.967",
+   "what": "smallest order at a fixed positive width on L, lawson-platen2-data, Wasserstein-2"
+  },
+  "LawsonPlatenUsVE": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "0.40",
+   "what": "worst-case Wasserstein-2 order on Us, VE, eta = 1, lawson-platen2-data"
+  },
+  "LawsonSlopeLeading": {
+   "source": "closed form",
+   "text": "2.83",
+   "what": "leading order slope c^2 sqrt(m^2 + s^2) / 2 at s = 1"
+  },
+  "LawsonSlopeObserved": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "2.78",
+   "what": "slope of C / Lambda against Lambda, Lawson-Euler in data form, VE, eta = 1"
+  },
+  "MixAllUVEMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.68",
+   "what": "all methods on U0, VE, largest"
+  },
+  "MixAllUVEMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.60",
+   "what": "all methods on U0, VE, smallest"
+  },
+  "MixFew": {
+   "source": "results/order/mixture_orders.json",
+   "text": "9",
+   "what": "rows with too few trusted points"
+  },
+  "MixFirstGTwoMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.36",
+   "what": "first order methods on G2, largest"
+  },
+  "MixFirstGTwoMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.88",
+   "what": "first order methods on G2, smallest"
+  },
+  "MixFirstLGMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.08",
+   "what": "first order methods without Lawson schemes on L and G4, largest"
+  },
+  "MixFirstLGMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.90",
+   "what": "first order methods without Lawson schemes on L and G4, smallest"
+  },
+  "MixFirstUVPMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.60",
+   "what": "first order methods on U0, VP, largest"
+  },
+  "MixFirstUVPMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.93",
+   "what": "first order methods on U0, VP, smallest"
+  },
+  "MixFirstUsMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.58",
+   "what": "first order methods without Lawson schemes on Us, largest"
+  },
+  "MixFirstUsMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.60",
+   "what": "first order methods without Lawson schemes on Us, smallest"
+  },
+  "MixKeeps": {
+   "source": "results/order/mixture_orders.json",
+   "text": "177",
+   "what": "rows with the verdict keeps"
+  },
+  "MixLawsonEulerDataMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.88",
+   "what": "Lawson-Euler in data form on L, largest"
+  },
+  "MixLawsonEulerDataMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.43",
+   "what": "Lawson-Euler in data form on L, smallest"
+  },
+  "MixLawsonEulerDataUsMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.38",
+   "what": "Lawson-Euler in data form on Us, largest"
+  },
+  "MixLawsonEulerDataUsMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.00",
+   "what": "Lawson-Euler in data form on Us, smallest"
+  },
+  "MixLawsonEulerNoiseMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.07",
+   "what": "Lawson-Euler in noise form on L, largest"
+  },
+  "MixLawsonEulerNoiseMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.86",
+   "what": "Lawson-Euler in noise form on L, smallest"
+  },
+  "MixLawsonNoiseUsMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "3.48",
+   "what": "the two Lawson schemes in noise form on Us, largest"
+  },
+  "MixLawsonNoiseUsMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.89",
+   "what": "the two Lawson schemes in noise form on Us, smallest"
+  },
+  "MixLawsonPlatenDataMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.86",
+   "what": "Lawson-Platen in data form on L, largest"
+  },
+  "MixLawsonPlatenDataMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.35",
+   "what": "Lawson-Platen in data form on L, smallest"
+  },
+  "MixLawsonPlatenDataUsMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.79",
+   "what": "Lawson-Platen in data form on Us, largest"
+  },
+  "MixLawsonPlatenDataUsMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.00",
+   "what": "Lawson-Platen in data form on Us, smallest"
+  },
+  "MixLawsonPlatenNoiseMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "2.92",
+   "what": "Lawson-Platen in noise form on L, largest"
+  },
+  "MixLawsonPlatenNoiseMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "2.12",
+   "what": "Lawson-Platen in noise form on L, smallest"
+  },
+  "MixMidpointNarrowMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.77",
+   "what": "exponential midpoint in data form on M-narrow, L and G4, eta = 0, largest"
+  },
+  "MixMidpointNarrowMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.56",
+   "what": "exponential midpoint in data form on M-narrow, L and G4, eta = 0, smallest"
+  },
+  "MixReduced": {
+   "source": "results/order/mixture_orders.json",
+   "text": "178",
+   "what": "rows with the verdict reduced"
+  },
+  "MixRows": {
+   "source": "results/order/mixture_orders.json",
+   "text": "364",
+   "what": "rows of the mixture study (grid, method, family, process, eta)"
+  },
+  "MixSecondGTwoMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "3.25",
+   "what": "second order methods on G2, largest"
+  },
+  "MixSecondGTwoMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.67",
+   "what": "second order methods on G2, smallest"
+  },
+  "MixSecondLGMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "4.85",
+   "what": "second order methods without Lawson schemes on L and G4, largest"
+  },
+  "MixSecondLGMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.56",
+   "what": "second order methods without Lawson schemes on L and G4, smallest"
+  },
+  "MixSecondUVPMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "2.06",
+   "what": "second order methods on U0, VP, largest"
+  },
+  "MixSecondUVPMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "1.20",
+   "what": "second order methods on U0, VP, smallest"
+  },
+  "MixSecondUsMax": {
+   "source": "results/order/mixture_orders.json",
+   "text": "5.84",
+   "what": "second order methods without Lawson schemes on Us, largest"
+  },
+  "MixSecondUsMin": {
+   "source": "results/order/mixture_orders.json",
+   "text": "0.93",
+   "what": "second order methods without Lawson schemes on Us, smallest"
+  },
+  "NoiseFormKLMax": {
+   "source": "results/order/stopping_*_eta1.json",
+   "text": "0.5003",
+   "what": "largest sqrt(KL) N / Lambda of the noise form at a point mass over the stopping times"
+  },
+  "NoiseFormKLMin": {
+   "source": "results/order/stopping_*_eta1.json",
+   "text": "0.5002",
+   "what": "smallest sqrt(KL) N / Lambda of the noise form at a point mass over the stopping times"
+  },
+  "PlateauVE": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "0.00200",
+   "what": "worst-case distance to the target on L with the default stopping time at the largest budget, ve, eta = 1"
+  },
+  "PlateauVP": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "0.0105",
+   "what": "worst-case distance to the target on L with the default stopping time at the largest budget, vp, eta = 1"
+  },
+  "PointMassCases": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "56",
+   "what": "pairs of grid and data-form exponential method at width zero"
+  },
+  "PointMassExact": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "56",
+   "what": "of these, with errors of mean and variance below 1e-12 at every budget"
+  },
+  "ReducedK": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "2",
+   "what": "of these, with the verdict reduced, grid K"
+  },
+  "ReducedL": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "0",
+   "what": "of these, with the verdict reduced, grid L"
+  },
+  "SharpLowerMax": {
+   "source": "closed form",
+   "text": "1.31",
+   "what": "worst case over lower bound, grid uniform in time to zero, N at least 256, largest"
+  },
+  "SharpLowerMin": {
+   "source": "closed form",
+   "text": "1.04",
+   "what": "worst case over lower bound, grid uniform in time to zero, N at least 256, smallest"
+  },
+  "SharpUpperMax": {
+   "source": "closed form",
+   "text": "2.52",
+   "what": "upper bound over worst case, grid uniform in time to zero, N at least 256, largest"
+  },
+  "SharpUpperMin": {
+   "source": "closed form",
+   "text": "2.00",
+   "what": "upper bound over worst case, grid uniform in time to zero, N at least 256, smallest"
+  },
+  "StoSlopeLarge": {
+   "source": "closed form",
+   "text": "1.00",
+   "what": "local slope of the variance error between 2^20 and 2^22 steps, VE, U0, eta = 1, s = 1"
+  },
+  "StoSlopeTested": {
+   "source": "closed form",
+   "text": "0.95",
+   "what": "local slope of the variance error between 2^12 and 2^14 steps, VE, U0, eta = 1, s = 1"
+  },
+  "UsChanging": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "24",
+   "what": "of these, with a change of more than two percent over the four stopping times"
+  },
+  "UsEntries": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "24",
+   "what": "entries of the table of constants on the grid Us, eta = 1"
+  },
+  "UsGrowthFirstMax": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "58",
+   "what": "the same, largest growth among the methods of order one"
+  },
+  "UsGrowthFirstMin": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "1.7",
+   "what": "the same, smallest growth among the methods of order one"
+  },
+  "UsGrowthSecondMin": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "318",
+   "what": "smallest growth of the constant on Us between the largest and the smallest stopping time, VP, eta = 1, methods of order two"
+  },
+  "UzeroVarSecondVPMax": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "1.31",
+   "what": "largest worst-case order of the variance on U0, VP, methods of order two"
+  },
+  "UzeroVarSecondVPMin": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "1.02",
+   "what": "smallest worst-case order of the variance on U0, VP, methods of order two"
+  },
+  "UzeroWtwoVEMax": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "1.01",
+   "what": "largest worst-case Wasserstein-2 order on U0, VE, all methods"
+  },
+  "UzeroWtwoVEMin": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "0.89",
+   "what": "smallest worst-case Wasserstein-2 order on U0, VE, all methods"
+  },
+  "UzeroWtwoVPMax": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "0.66",
+   "what": "largest worst-case Wasserstein-2 order on U0, VP, all methods"
+  },
+  "UzeroWtwoVPMin": {
+   "source": "results/order/gaussian_orders.json",
+   "text": "0.46",
+   "what": "smallest worst-case Wasserstein-2 order on U0, VP, all methods"
+  },
+  "ValidationFailed": {
+   "source": "results/validation",
+   "text": "0",
+   "what": "validation checks failed"
+  },
+  "ValidationNotAssessed": {
+   "source": "results/validation",
+   "text": "32",
+   "what": "validation checks not assessed because the error is at rounding level"
+  },
+  "ValidationPassed": {
+   "source": "results/validation",
+   "text": "160",
+   "what": "validation checks passed"
+  },
+  "ValidationShortLinear": {
+   "source": "results/validation/weak_linear.json",
+   "text": "1.71",
+   "what": "order of the variance error on 2^3 to 2^12 steps, exponential midpoint in noise form, VP, eta = 1"
+  },
+  "ValidationShortStrongGaussian": {
+   "source": "results/validation/strong.json",
+   "text": "0.77",
+   "what": "strong order on 2^3 to 2^8 steps, Lawson-Euler in data form, VP, gaussian target"
+  },
+  "ValidationShortStrongMixture": {
+   "source": "results/validation/strong.json",
+   "text": "0.79",
+   "what": "strong order on 2^3 to 2^8 steps, Lawson-Euler in data form, VP, mixture target"
+  }
+ }
+}

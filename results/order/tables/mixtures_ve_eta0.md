@@ -1,0 +1,92 @@
+# Mixtures, worst case, ve, eta = 0
+
+Each row gives the observed order of the worst trusted weak error over the targets of the family and the eight test functions.
+
+| family | grid | method | p | order | smallest slope | largest slope | verdict | attained at | trusted share at the last budget |
+|---|---|---|---|---|---|---|---|---|---|
+| dial | U0 | euler-maruyama | 1 | 0.86 | 0.59 | 0.97 | reduced | M(1), x2 | 0.86 |
+| dial | U0 | exponential-euler-data | 1 | 0.86 | 0.59 | 0.97 | reduced | M(1), x2 | 0.86 |
+| dial | U0 | exponential-euler-noise | 1 | 0.86 | 0.59 | 0.97 | reduced | M(1), x2 | 0.86 |
+| dial | U0 | exponential-midpoint-data | 2 | 1.14 | 0.27 | 1.63 | reduced | M(0.3), sin5 | 0.96 |
+| dial | U0 | exponential-midpoint-noise | 2 | 1.17 | 0.28 | 1.92 | reduced | M(0.1), sin5 | 0.96 |
+| dial | U0 | heun | 2 | 1.20 | 0.29 | 1.67 | reduced | M(0.1), sin5 | 0.96 |
+| dial | U0 | srk2-additive | 2 | 1.41 | 0.34 | 2.22 | reduced | M(0.001), sin5 | 0.96 |
+| M-narrow | U0 | euler-maruyama | 1 | 1.03 | 0.64 | 1.20 | reduced | M-narrow, x2 | 1.00 |
+| M-narrow | U0 | exponential-euler-data | 1 | 1.03 | 0.64 | 1.20 | reduced | M-narrow, x2 | 1.00 |
+| M-narrow | U0 | exponential-euler-noise | 1 | 1.03 | 0.64 | 1.20 | reduced | M-narrow, x2 | 1.00 |
+| M-narrow | U0 | exponential-midpoint-data | 2 | 1.29 | 0.27 | 2.03 | reduced | M-narrow, x2 | 1.00 |
+| M-narrow | U0 | exponential-midpoint-noise | 2 | 1.40 | 0.27 | 2.45 | reduced | M-narrow, sin2 | 1.00 |
+| M-narrow | U0 | heun | 2 | 1.43 | 0.28 | 2.23 | reduced | M-narrow, x2 | 1.00 |
+| M-narrow | U0 | srk2-additive | 2 | 1.47 | 0.07 | 2.28 | reduced | M-narrow, sin5 | 0.12 |
+| dial | G2 | euler-maruyama | 1 | 0.97 | 0.91 | 0.99 | keeps | M(1), x2 | 0.96 |
+| dial | G2 | exponential-euler-data | 1 | 0.97 | 0.91 | 0.99 | keeps | M(1), x2 | 0.96 |
+| dial | G2 | exponential-euler-noise | 1 | 0.97 | 0.91 | 0.99 | keeps | M(1), x2 | 0.96 |
+| dial | G2 | exponential-midpoint-data | 2 | 1.95 | 1.84 | 1.99 | keeps | M(1), x2 | 0.96 |
+| dial | G2 | exponential-midpoint-noise | 2 | 1.98 | 1.92 | 2.01 | keeps | M(1), x2 | 0.96 |
+| dial | G2 | heun | 2 | 1.96 | 1.80 | 2.00 | reduced | M(1), x2 | 0.96 |
+| dial | G2 | srk2-additive | 2 | 2.03 | 2.01 | 2.04 | keeps | M(1), x2 | 0.96 |
+| M-narrow | G2 | euler-maruyama | 1 | 0.99 | 0.95 | 1.00 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | G2 | exponential-euler-data | 1 | 0.99 | 0.95 | 1.00 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | G2 | exponential-euler-noise | 1 | 0.99 | 0.95 | 1.00 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | G2 | exponential-midpoint-data | 2 | 1.85 | 0.92 | 2.56 | reduced | M-narrow, x2 | 0.00 |
+| M-narrow | G2 | exponential-midpoint-noise | 2 | 1.98 | 1.04 | 3.10 | reduced | M-narrow, x2 | 0.00 |
+| M-narrow | G2 | heun | 2 | 1.98 | 1.43 | 2.27 | reduced | M-narrow, x2 | 0.00 |
+| M-narrow | G2 | srk2-additive | 2 | 2.31 | 2.09 | 5.98 | keeps | M-narrow, x2 | 0.00 |
+| dial | G4 | euler-maruyama | 1 | 0.98 | 0.94 | 1.00 | keeps | M(1), x2 | 0.96 |
+| dial | G4 | exponential-euler-data | 1 | 0.98 | 0.94 | 1.00 | keeps | M(1), x2 | 0.96 |
+| dial | G4 | exponential-euler-noise | 1 | 0.98 | 0.94 | 1.00 | keeps | M(1), x2 | 0.96 |
+| dial | G4 | exponential-midpoint-data | 2 | 1.96 | 1.89 | 2.00 | keeps | M(1), x2 | 0.96 |
+| dial | G4 | exponential-midpoint-noise | 2 | 2.04 | 2.01 | 2.11 | keeps | M(1), x2 | 0.82 |
+| dial | G4 | heun | 2 | 2.04 | 2.01 | 2.11 | keeps | M(1), x2 | 0.96 |
+| dial | G4 | srk2-additive | 2 | 2.00 | 1.86 | 2.04 | keeps | M(1), x2 | 0.96 |
+| M-narrow | G4 | euler-maruyama | 1 | 0.99 | 0.96 | 1.00 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | G4 | exponential-euler-data | 1 | 0.99 | 0.96 | 1.00 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | G4 | exponential-euler-noise | 1 | 0.99 | 0.96 | 1.00 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | G4 | exponential-midpoint-data | 2 | 1.56 | 1.27 | 1.80 | reduced | M-narrow, x2 | 0.00 |
+| M-narrow | G4 | exponential-midpoint-noise | 2 | 2.32 | 1.72 | 2.77 | reduced | M-narrow, x2 | 0.00 |
+| M-narrow | G4 | heun | 2 | 2.70 | 2.09 | 4.29 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | G4 | srk2-additive | 2 | 2.04 | 1.84 | 2.30 | keeps | M-narrow, x2 | 0.00 |
+| dial | Us | euler-maruyama | 1 | 0.86 | 0.59 | 0.97 | reduced | M(1), x2 | 0.97 |
+| dial | Us | exponential-euler-data | 1 | 0.86 | 0.59 | 0.97 | reduced | M(1), x2 | 0.97 |
+| dial | Us | exponential-euler-noise | 1 | 0.86 | 0.59 | 0.97 | reduced | M(1), x2 | 0.97 |
+| dial | Us | exponential-midpoint-data | 2 | 1.19 | 0.29 | 1.71 | reduced | M(0.3), sin5 | 0.97 |
+| dial | Us | exponential-midpoint-noise | 2 | 3.37 | 1.70 | 5.40 | reduced | M(0.1), sin5 | 0.97 |
+| dial | Us | heun | 2 | 4.82 | 2.10 | 8.15 | keeps | M(0.03), sin5 | 0.97 |
+| dial | Us | lawson-euler-data | 1 | 0.00 | 0.00 | 0.01 | reduced | M(1), x2 | 1.00 |
+| dial | Us | lawson-euler-noise | 1 | 1.38 | 0.78 | 3.02 | reduced | M(1), x2 | 0.97 |
+| dial | Us | lawson-platen2-data | 2 | 0.37 | 0.29 | 0.48 | reduced | M(0), x2 | 1.00 |
+| dial | Us | lawson-platen2-noise | 2 | 3.48 | 3.50 | 6.85 | keeps | M(0.03), sin5 | 0.59 |
+| dial | Us | srk2-additive | 2 | n/a | n/a | n/a | too few trusted points | n/a | 0.41 |
+| M-narrow | Us | euler-maruyama | 1 | 1.03 | 0.64 | 1.20 | reduced | M-narrow, x2 | 1.00 |
+| M-narrow | Us | exponential-euler-data | 1 | 1.03 | 0.64 | 1.20 | reduced | M-narrow, x2 | 1.00 |
+| M-narrow | Us | exponential-euler-noise | 1 | 1.03 | 0.64 | 1.20 | reduced | M-narrow, x2 | 1.00 |
+| M-narrow | Us | exponential-midpoint-data | 2 | 1.31 | 0.29 | 1.92 | reduced | M-narrow, x2 | 1.00 |
+| M-narrow | Us | exponential-midpoint-noise | 2 | 2.23 | 2.38 | 3.23 | keeps | M-narrow, x2 | 1.00 |
+| M-narrow | Us | heun | 2 | 1.65 | 0.04 | 2.11 | reduced | M-narrow, sin5 | 0.12 |
+| M-narrow | Us | lawson-euler-data | 1 | 0.00 | 0.00 | 0.01 | reduced | M-narrow, cos2 | 1.00 |
+| M-narrow | Us | lawson-euler-noise | 1 | 1.92 | -0.37 | 4.24 | reduced | M-narrow, sin5 | 0.12 |
+| M-narrow | Us | lawson-platen2-data | 2 | 0.01 | 0.00 | 0.05 | reduced | M-narrow, cos2 | 0.88 |
+| M-narrow | Us | lawson-platen2-noise | 2 | 3.08 | 1.80 | 4.28 | keeps | M-narrow, sin5 | 0.00 |
+| M-narrow | Us | srk2-additive | 2 | n/a | n/a | n/a | too few trusted points | n/a | 0.88 |
+| dial | L | euler-maruyama | 1 | 0.98 | 0.95 | 1.00 | keeps | M(1), x2 | 0.97 |
+| dial | L | exponential-euler-data | 1 | 0.98 | 0.95 | 1.00 | keeps | M(1), x2 | 0.97 |
+| dial | L | exponential-euler-noise | 1 | 0.98 | 0.95 | 1.00 | keeps | M(1), x2 | 0.97 |
+| dial | L | exponential-midpoint-data | 2 | 1.97 | 1.89 | 2.00 | keeps | M(1), x2 | 0.97 |
+| dial | L | exponential-midpoint-noise | 2 | 2.03 | 2.01 | 2.10 | keeps | M(1), x2 | 0.92 |
+| dial | L | heun | 2 | 2.06 | 2.01 | 2.18 | keeps | M(1), x2 | 0.97 |
+| dial | L | lawson-euler-data | 1 | 0.74 | 0.40 | 0.94 | reduced | M(1), x2 | 0.97 |
+| dial | L | lawson-euler-noise | 1 | 0.86 | 0.60 | 0.98 | reduced | M(1), x2 | 0.97 |
+| dial | L | lawson-platen2-data | 2 | 1.82 | 1.45 | 1.98 | reduced | M(1), x2 | 0.97 |
+| dial | L | lawson-platen2-noise | 2 | 2.18 | 2.02 | 2.66 | keeps | M(1), x2 | 0.97 |
+| dial | L | srk2-additive | 2 | 1.92 | 1.35 | 2.04 | reduced | M(1), x2 | 0.97 |
+| M-narrow | L | euler-maruyama | 1 | 0.99 | 0.98 | 2.00 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | L | exponential-euler-data | 1 | 0.99 | 0.98 | 2.00 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | L | exponential-euler-noise | 1 | 0.99 | 0.98 | 2.00 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | L | exponential-midpoint-data | 2 | 1.69 | 1.58 | 1.82 | reduced | M-narrow, x2 | 0.00 |
+| M-narrow | L | exponential-midpoint-noise | 2 | 2.55 | 2.21 | 2.90 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | L | heun | 2 | 3.11 | 2.20 | 4.83 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | L | lawson-euler-data | 1 | 0.83 | 0.51 | 2.61 | reduced | M-narrow, x2 | 0.88 |
+| M-narrow | L | lawson-euler-noise | 1 | 0.92 | 0.80 | 0.98 | reduced | M-narrow, x2 | 0.88 |
+| M-narrow | L | lawson-platen2-data | 2 | 1.35 | 0.61 | 2.88 | reduced | M-narrow, x2 | 0.00 |
+| M-narrow | L | lawson-platen2-noise | 2 | 2.92 | 2.09 | 5.12 | keeps | M-narrow, x2 | 0.00 |
+| M-narrow | L | srk2-additive | 2 | 1.80 | 1.60 | 2.00 | reduced | M-narrow, x2 | 0.00 |

@@ -1,0 +1,50 @@
+# private working notes
+_admin/
+
+# environments and secrets
+.env
+*.env
+.venv/
+venv/
+
+# Python caches and build output
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# data that is downloaded or recomputed
+data/raw/
+data/cache/
+
+# editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# LaTeX sources and build files
+paper/*/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+
+# small test runs of the experiments
+quick/

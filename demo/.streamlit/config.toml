@@ -1,0 +1,13 @@
+# Settings of the demo. They apply when the demo is started from this folder
+# or with its entry point `app.py`.
+
+[theme]
+base = "light"
+primaryColor = "#0072B2"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"

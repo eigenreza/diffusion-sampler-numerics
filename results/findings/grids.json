@@ -1,0 +1,1234 @@
+{
+ "numbers": {
+  "ControlAbsoluteToLVPMaxSixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "109",
+   "what": "largest ratio of the controlled run to the grid L, absolute estimate, VP, N = 64"
+  },
+  "ControlNarrowToLVESixteen": {
+   "source": "results/grids/adaptive.json",
+   "text": "3.34",
+   "what": "ratio of the weak error of the controlled run to that on the grid L, the mixture with a narrow component, estimate scaled by the spread, VE, N = 16"
+  },
+  "ControlNarrowToLVESixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.45",
+   "what": "ratio of the weak error of the controlled run to that on the grid L, the mixture with a narrow component, estimate scaled by the spread, VE, N = 64"
+  },
+  "ControlNarrowToLVEThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.54",
+   "what": "ratio of the weak error of the controlled run to that on the grid L, the mixture with a narrow component, estimate scaled by the spread, VE, N = 32"
+  },
+  "ControlNarrowToLVPSixteen": {
+   "source": "results/grids/adaptive.json",
+   "text": "9.45",
+   "what": "ratio of the weak error of the controlled run to that on the grid L, the mixture with a narrow component, estimate scaled by the spread, VP, N = 16"
+  },
+  "ControlNarrowToLVPSixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.32",
+   "what": "ratio of the weak error of the controlled run to that on the grid L, the mixture with a narrow component, estimate scaled by the spread, VP, N = 64"
+  },
+  "ControlNarrowToLVPThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.49",
+   "what": "ratio of the weak error of the controlled run to that on the grid L, the mixture with a narrow component, estimate scaled by the spread, VP, N = 32"
+  },
+  "ControlNarrowTrustedVESixteen": {
+   "source": "results/grids/adaptive.json",
+   "text": "8",
+   "what": "test functions, of 8, with a trusted weak error on the controlled grid, the mixture with a narrow component, estimate scaled by the spread, VE, N = 16"
+  },
+  "ControlNarrowTrustedVESixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "8",
+   "what": "test functions, of 8, with a trusted weak error on the controlled grid, the mixture with a narrow component, estimate scaled by the spread, VE, N = 64"
+  },
+  "ControlNarrowTrustedVEThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "8",
+   "what": "test functions, of 8, with a trusted weak error on the controlled grid, the mixture with a narrow component, estimate scaled by the spread, VE, N = 32"
+  },
+  "ControlNarrowTrustedVPSixteen": {
+   "source": "results/grids/adaptive.json",
+   "text": "3",
+   "what": "test functions, of 8, with a trusted weak error on the controlled grid, the mixture with a narrow component, estimate scaled by the spread, VP, N = 16"
+  },
+  "ControlNarrowTrustedVPSixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "1",
+   "what": "test functions, of 8, with a trusted weak error on the controlled grid, the mixture with a narrow component, estimate scaled by the spread, VP, N = 64"
+  },
+  "ControlNarrowTrustedVPThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "8",
+   "what": "test functions, of 8, with a trusted weak error on the controlled grid, the mixture with a narrow component, estimate scaled by the spread, VP, N = 32"
+  },
+  "ControlToKVEMaxSixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.42",
+   "what": "largest ratio of the error of the controlled run to that on the grid K over targets and measures, estimate scaled by the spread, VE, N = 64"
+  },
+  "ControlToKVEMaxThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.70",
+   "what": "largest ratio of the error of the controlled run to that on the grid K over targets and measures, estimate scaled by the spread, VE, N = 32"
+  },
+  "ControlToKVEMedianSixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.15",
+   "what": "median ratio of the error of the controlled run to that on the grid K over targets and measures, estimate scaled by the spread, VE, N = 64"
+  },
+  "ControlToKVEMedianThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.29",
+   "what": "median ratio of the error of the controlled run to that on the grid K over targets and measures, estimate scaled by the spread, VE, N = 32"
+  },
+  "ControlToKVPMaxSixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.30",
+   "what": "largest ratio of the error of the controlled run to that on the grid K over targets and measures, estimate scaled by the spread, VP, N = 64"
+  },
+  "ControlToKVPMaxThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.40",
+   "what": "largest ratio of the error of the controlled run to that on the grid K over targets and measures, estimate scaled by the spread, VP, N = 32"
+  },
+  "ControlToKVPMedianSixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.13",
+   "what": "median ratio of the error of the controlled run to that on the grid K over targets and measures, estimate scaled by the spread, VP, N = 64"
+  },
+  "ControlToKVPMedianThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.24",
+   "what": "median ratio of the error of the controlled run to that on the grid K over targets and measures, estimate scaled by the spread, VP, N = 32"
+  },
+  "ControlToLEarlyCases": {
+   "source": "results/grids/adaptive.json",
+   "text": "48",
+   "what": "comparisons of the controlled run with the grid L at the budgets 8 and 16 (process, target, measure, budget)"
+  },
+  "ControlToLEarlyMedianMax": {
+   "source": "results/grids/adaptive.json",
+   "text": "12.11",
+   "what": "largest median over targets and measures of the ratio of the controlled run to the grid L, estimate scaled by the spread, over processes and the budgets 8 and 16"
+  },
+  "ControlToLEarlyMedianMin": {
+   "source": "results/grids/adaptive.json",
+   "text": "6.20",
+   "what": "smallest median over targets and measures of the ratio of the controlled run to the grid L, estimate scaled by the spread, over processes and the budgets 8 and 16"
+  },
+  "ControlToLEarlyWorse": {
+   "source": "results/grids/adaptive.json",
+   "text": "48",
+   "what": "of these, with a larger error of the controlled run"
+  },
+  "ControlToLVEMaxSixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.55",
+   "what": "largest ratio of the error of the controlled run to that on the grid L over targets and measures, estimate scaled by the spread, VE, N = 64"
+  },
+  "ControlToLVEMaxThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.79",
+   "what": "largest ratio of the error of the controlled run to that on the grid L over targets and measures, estimate scaled by the spread, VE, N = 32"
+  },
+  "ControlToLVEMedianSixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.34",
+   "what": "median ratio of the error of the controlled run to that on the grid L over targets and measures, estimate scaled by the spread, VE, N = 64"
+  },
+  "ControlToLVEMedianThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.62",
+   "what": "median ratio of the error of the controlled run to that on the grid L over targets and measures, estimate scaled by the spread, VE, N = 32"
+  },
+  "ControlToLVPMaxSixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.92",
+   "what": "largest ratio of the error of the controlled run to that on the grid L over targets and measures, estimate scaled by the spread, VP, N = 64"
+  },
+  "ControlToLVPMaxThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "1.84",
+   "what": "largest ratio of the error of the controlled run to that on the grid L over targets and measures, estimate scaled by the spread, VP, N = 32"
+  },
+  "ControlToLVPMedianSixtyFour": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.31",
+   "what": "median ratio of the error of the controlled run to that on the grid L over targets and measures, estimate scaled by the spread, VP, N = 64"
+  },
+  "ControlToLVPMedianThirtyTwo": {
+   "source": "results/grids/adaptive.json",
+   "text": "0.57",
+   "what": "median ratio of the error of the controlled run to that on the grid L over targets and measures, estimate scaled by the spread, VP, N = 32"
+  },
+  "ControlToOptimumVEEarlyMax": {
+   "source": "results/grids/adaptive.json",
+   "text": "8900",
+   "what": "largest ratio of the controlled run to the optimized fixed grid, VE, both scalings of the estimate, both measures, budgets 8 and 16"
+  },
+  "ControlToOptimumVEEarlyMin": {
+   "source": "results/grids/adaptive.json",
+   "text": "6.12",
+   "what": "smallest ratio of the controlled run to the optimized fixed grid, VE, both scalings of the estimate, both measures, budgets 8 and 16"
+  },
+  "ControlToOptimumVEKlSixtyFourMax": {
+   "source": "results/grids/adaptive.json",
+   "text": "7.80",
+   "what": "largest ratio of the controlled run to the optimized fixed grid, VE, both scalings of the estimate, Kullback-Leibler, N = 64"
+  },
+  "ControlToOptimumVEKlSixtyFourMin": {
+   "source": "results/grids/adaptive.json",
+   "text": "4.07",
+   "what": "smallest ratio of the controlled run to the optimized fixed grid, VE, both scalings of the estimate, Kullback-Leibler, N = 64"
+  },
+  "ControlToOptimumVEMin": {
+   "source": "results/grids/adaptive.json",
+   "text": "2.02",
+   "what": "smallest ratio of the controlled run to the optimized fixed grid, VE, both scalings of the estimate, both measures, all budgets"
+  },
+  "ControlToOptimumVEWtwoSixtyFourMax": {
+   "source": "results/grids/adaptive.json",
+   "text": "2.79",
+   "what": "largest ratio of the controlled run to the optimized fixed grid, VE, both scalings of the estimate, Wasserstein-2, N = 64"
+  },
+  "ControlToOptimumVEWtwoSixtyFourMin": {
+   "source": "results/grids/adaptive.json",
+   "text": "2.02",
+   "what": "smallest ratio of the controlled run to the optimized fixed grid, VE, both scalings of the estimate, Wasserstein-2, N = 64"
+  },
+  "ExactAgree": {
+   "source": "results/grids/exact_optimum.json",
+   "text": "192",
+   "what": "of these, on which the numerical optimum and the exact optimum differ by at most 1e-6 in relative terms"
+  },
+  "ExactGrids": {
+   "source": "results/grids/exact_optimum.json",
+   "text": "192",
+   "what": "numerically optimized grids of the first order step on one scale with eta = 0 or eta = 1, where the optimal grid is known exactly"
+  },
+  "GainComparisons": {
+   "source": "results/grids/grids_*.json",
+   "text": "60",
+   "what": "comparisons of the closed-form grid with a usual schedule (process, method, eta, measure, schedule)"
+  },
+  "GainFirstKlToLMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "0.53",
+   "what": "largest largest ratio to L over targets and budgets, first order step, Kullback-Leibler, over processes and eta"
+  },
+  "GainFirstKlToLMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "0.35",
+   "what": "smallest largest ratio to L over targets and budgets, first order step, Kullback-Leibler, over processes and eta"
+  },
+  "GainFirstWtwoToLMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "0.59",
+   "what": "largest largest ratio to L over targets and budgets, first order step, Wasserstein-2, over processes and eta"
+  },
+  "GainFirstWtwoToLMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "0.54",
+   "what": "smallest largest ratio to L over targets and budgets, first order step, Wasserstein-2, over processes and eta"
+  },
+  "GainHolds": {
+   "source": "results/grids/grids_*.json",
+   "text": "59",
+   "what": "of these, with the largest ratio below 0.8"
+  },
+  "GainLargestRatio": {
+   "source": "results/grids/grids_*.json",
+   "text": "0.82",
+   "what": "largest ratio among all comparisons"
+  },
+  "GainLargestRatioBudget": {
+   "source": "results/grids/grids_*.json",
+   "text": "8",
+   "what": "budget at which the largest ratio among all comparisons occurs"
+  },
+  "HeunGridsVE": {
+   "source": "results/grids/adaptive.json",
+   "text": "48",
+   "what": "optimized grids for Heun's method, VE (target, measure, budget)"
+  },
+  "HeunGridsVP": {
+   "source": "results/grids/adaptive.json",
+   "text": "48",
+   "what": "optimized grids for Heun's method, VP (target, measure, budget)"
+  },
+  "HeunLawToLCases": {
+   "source": "results/grids/adaptive.json",
+   "text": "96",
+   "what": "comparisons of the closed-form grid with the grid L for Heun's method (process, target, measure, budget)"
+  },
+  "HeunLawToLMax": {
+   "source": "results/grids/adaptive.json",
+   "text": "52457",
+   "what": "largest ratio of the error on the first order closed-form grid to that on the grid L, Heun's method, eta = 0, over processes, targets, measures and budgets"
+  },
+  "HeunLawToLMin": {
+   "source": "results/grids/adaptive.json",
+   "text": "1.31",
+   "what": "smallest ratio of the error on the first order closed-form grid to that on the grid L, Heun's method, eta = 0, over processes, targets, measures and budgets"
+  },
+  "HeunLawToLWorse": {
+   "source": "results/grids/adaptive.json",
+   "text": "96",
+   "what": "of these, with a larger error on the closed-form grid"
+  },
+  "HeunRoundingVE": {
+   "source": "results/grids/adaptive.json",
+   "text": "0",
+   "what": "of these, with an error below 1e-20, VE"
+  },
+  "HeunRoundingVP": {
+   "source": "results/grids/adaptive.json",
+   "text": "44",
+   "what": "of these, with an error below 1e-20, VP"
+  },
+  "LawKlEtaHalfMaxEight": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.040",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 8"
+  },
+  "LawKlEtaHalfMaxSixteen": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.011",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 16"
+  },
+  "LawKlEtaHalfMaxSixtyFour": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.002",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 64"
+  },
+  "LawKlEtaHalfMaxThirtyTwo": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.005",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 32"
+  },
+  "LawKlEtaHalfMedianEight": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.009",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 8"
+  },
+  "LawKlEtaHalfMedianSixteen": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.003",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 16"
+  },
+  "LawKlEtaHalfMedianSixtyFour": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.000",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 64"
+  },
+  "LawKlEtaHalfMedianThirtyTwo": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.001",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 32"
+  },
+  "LawKlEtaOneMaxEight": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.189",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 8"
+  },
+  "LawKlEtaOneMaxSixteen": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.113",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 16"
+  },
+  "LawKlEtaOneMaxSixtyFour": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.029",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 64"
+  },
+  "LawKlEtaOneMaxThirtyTwo": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.061",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 32"
+  },
+  "LawKlEtaOneMedianEight": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.104",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 8"
+  },
+  "LawKlEtaOneMedianSixteen": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.037",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 16"
+  },
+  "LawKlEtaOneMedianSixtyFour": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.002",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 64"
+  },
+  "LawKlEtaOneMedianThirtyTwo": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.010",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 32"
+  },
+  "LawKlEtaZeroMaxEight": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0148",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 8"
+  },
+  "LawKlEtaZeroMaxSixteen": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0007",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 16"
+  },
+  "LawKlEtaZeroMaxSixtyFour": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0000",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 64"
+  },
+  "LawKlEtaZeroMaxThirtyTwo": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0000",
+   "what": "largest ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 32"
+  },
+  "LawKlEtaZeroMedianEight": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0000",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 8"
+  },
+  "LawKlEtaZeroMedianSixteen": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0000",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 16"
+  },
+  "LawKlEtaZeroMedianSixtyFour": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0000",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 64"
+  },
+  "LawKlEtaZeroMedianThirtyTwo": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0000",
+   "what": "median ratio over processes and targets of the Kullback-Leibler divergence on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 32"
+  },
+  "LawKlEtaZeroOneScaleMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0000",
+   "what": "largest ratio of the Kullback-Leibler divergence on the closed-form grid to the optimum over the targets with one scale, the processes and the budgets, first order step, eta = 0"
+  },
+  "LawWtwoEtaHalfMaxEight": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.021",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 8"
+  },
+  "LawWtwoEtaHalfMaxSixteen": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.015",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 16"
+  },
+  "LawWtwoEtaHalfMaxSixtyFour": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.001",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 64"
+  },
+  "LawWtwoEtaHalfMaxThirtyTwo": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.003",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 0.5, N = 32"
+  },
+  "LawWtwoEtaOneMaxEight": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.109",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 8"
+  },
+  "LawWtwoEtaOneMaxSixteen": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.072",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 16"
+  },
+  "LawWtwoEtaOneMaxSixtyFour": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.014",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 64"
+  },
+  "LawWtwoEtaOneMaxThirtyTwo": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.030",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 1, N = 32"
+  },
+  "LawWtwoEtaZeroMaxEight": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0030",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 8"
+  },
+  "LawWtwoEtaZeroMaxSixteen": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0038",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 16"
+  },
+  "LawWtwoEtaZeroMaxSixtyFour": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0001",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 64"
+  },
+  "LawWtwoEtaZeroMaxThirtyTwo": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.0002",
+   "what": "largest ratio over processes and targets of the Wasserstein-2 distance on the closed-form grid to that on the optimized grid, first order step, eta = 0, N = 32"
+  },
+  "MidpointLawCases": {
+   "source": "results/grids/grids_*.json",
+   "text": "32",
+   "what": "cases of the exponential midpoint rule with the Kullback-Leibler divergence (process, eta, target)"
+  },
+  "MidpointLawGrows": {
+   "source": "results/grids/grids_*.json",
+   "text": "27",
+   "what": "of these, with a ratio to the optimum that grows from each budget to the next"
+  },
+  "MidpointLawMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "4.46",
+   "what": "largest ratio of the Kullback-Leibler divergence on the first order closed-form grid to the optimum, exponential midpoint rule, over processes, eta, targets and budgets"
+  },
+  "MidpointLawMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.31",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the first order closed-form grid to the optimum, exponential midpoint rule, over processes, eta, targets and budgets"
+  },
+  "MixtureBudgetMax": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "256",
+   "what": "largest number of score evaluations on the mixtures"
+  },
+  "MixtureBudgetMin": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "8",
+   "what": "smallest number of score evaluations on the mixtures"
+  },
+  "MixtureComponentToLMax": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "266",
+   "what": "largest ratio of the weak error on the closed-form grid with the component width as scale to that on the grid L, mixtures, over processes, widths, eta and budgets"
+  },
+  "MixtureComponentToLMin": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "1.28",
+   "what": "smallest ratio of the weak error on the closed-form grid with the component width as scale to that on the grid L, mixtures, over processes, widths, eta and budgets"
+  },
+  "MixtureEtaHalfToK": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "0.77",
+   "what": "largest ratio of the weak error on the closed-form grid with the scale from the covariance to that on the grid K, mixtures, eta = 0.5"
+  },
+  "MixtureEtaHalfToL": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "0.74",
+   "what": "largest ratio of the weak error on the closed-form grid with the scale from the covariance to that on the grid L, mixtures, eta = 0.5"
+  },
+  "MixtureEtaHalfToLBudget": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "256",
+   "what": "budget at which the largest ratio occurs, closed-form grid with the scale from the covariance against the grid L, mixtures, eta = 0.5"
+  },
+  "MixtureEtaHalfToLFirst": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "0.39",
+   "what": "largest ratio at the smallest budget, closed-form grid with the scale from the covariance against the grid L, mixtures, eta = 0.5"
+  },
+  "MixtureEtaHalfToLRising": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "4",
+   "what": "cases in which the ratio is larger at the largest budget than at the smallest, closed-form grid with the scale from the covariance against the grid L, mixtures, eta = 0.5"
+  },
+  "MixtureEtaHalfToUs": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "0.75",
+   "what": "largest ratio of the weak error on the closed-form grid with the scale from the covariance to that on the grid Us, mixtures, eta = 0.5"
+  },
+  "MixtureEtaOneNarrowBehindFrom": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "32",
+   "what": "smallest budget from which the ratio to L is above one at every larger budget, component width 0.02, eta = 1, both processes"
+  },
+  "MixtureEtaOneToK": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "2.72",
+   "what": "largest ratio of the weak error on the closed-form grid with the scale from the covariance to that on the grid K, mixtures, eta = 1"
+  },
+  "MixtureEtaOneToL": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "3.47",
+   "what": "largest ratio of the weak error on the closed-form grid with the scale from the covariance to that on the grid L, mixtures, eta = 1"
+  },
+  "MixtureEtaOneToLBudget": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "256",
+   "what": "budget at which the largest ratio occurs, closed-form grid with the scale from the covariance against the grid L, mixtures, eta = 1"
+  },
+  "MixtureEtaOneToLFirst": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "0.38",
+   "what": "largest ratio at the smallest budget, closed-form grid with the scale from the covariance against the grid L, mixtures, eta = 1"
+  },
+  "MixtureEtaOneToLRising": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "4",
+   "what": "cases in which the ratio is larger at the largest budget than at the smallest, closed-form grid with the scale from the covariance against the grid L, mixtures, eta = 1"
+  },
+  "MixtureEtaOneToUs": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "0.76",
+   "what": "largest ratio of the weak error on the closed-form grid with the scale from the covariance to that on the grid Us, mixtures, eta = 1"
+  },
+  "MixtureEtaZeroToK": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "0.56",
+   "what": "largest ratio of the weak error on the closed-form grid with the scale from the covariance to that on the grid K, mixtures, eta = 0"
+  },
+  "MixtureEtaZeroToL": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "0.52",
+   "what": "largest ratio of the weak error on the closed-form grid with the scale from the covariance to that on the grid L, mixtures, eta = 0"
+  },
+  "MixtureEtaZeroToLBudget": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "256",
+   "what": "budget at which the largest ratio occurs, closed-form grid with the scale from the covariance against the grid L, mixtures, eta = 0"
+  },
+  "MixtureEtaZeroToLFirst": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "0.38",
+   "what": "largest ratio at the smallest budget, closed-form grid with the scale from the covariance against the grid L, mixtures, eta = 0"
+  },
+  "MixtureEtaZeroToLRising": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "4",
+   "what": "cases in which the ratio is larger at the largest budget than at the smallest, closed-form grid with the scale from the covariance against the grid L, mixtures, eta = 0"
+  },
+  "MixtureEtaZeroToUs": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "0.78",
+   "what": "largest ratio of the weak error on the closed-form grid with the scale from the covariance to that on the grid Us, mixtures, eta = 0"
+  },
+  "MixtureRows": {
+   "source": "results/grids/grids_mixtures.json",
+   "text": "4",
+   "what": "mixture cases for each eta (process, component width)"
+  },
+  "NearActive": {
+   "source": "results/grids/exact_optimum.json",
+   "text": "27",
+   "what": "of these, with more steps than the bound needs"
+  },
+  "NearBelowTwo": {
+   "source": "results/grids/exact_optimum.json",
+   "text": "17",
+   "what": "of these, with a factor of the bound below 2"
+  },
+  "NearCases": {
+   "source": "results/grids/exact_optimum.json",
+   "text": "48",
+   "what": "cases of the bound for the grid uniform in the sine (process, target with one scale, budget up to 64)"
+  },
+  "OptimumAtLowerBound": {
+   "source": "results/grids/grids_*.json",
+   "text": "0",
+   "what": "optimized grids with a step at its lower bound"
+  },
+  "OptimumCases": {
+   "source": "results/grids/grids_*.json",
+   "text": "160",
+   "what": "cases with numerically optimized grids (process, method, eta, objective, target)"
+  },
+  "OptimumGradientSpreadMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "2.5e-5",
+   "what": "largest spread of the step derivatives over the optimized grids"
+  },
+  "OptimumGradientSpreadMedian": {
+   "source": "results/grids/grids_*.json",
+   "text": "5.7e-8",
+   "what": "median over the optimized grids of the spread of the step derivatives"
+  },
+  "OptimumGrids": {
+   "source": "results/grids/grids_*.json",
+   "text": "640",
+   "what": "numerically optimized grids (cases times budgets)"
+  },
+  "OptimumProjectedAll": {
+   "source": "results/grids/grids_*.json",
+   "text": "460",
+   "what": "optimized grids on which the projected gradient method met its test from all three starts"
+  },
+  "OptimumProjectedClosedFormOnly": {
+   "source": "results/grids/grids_*.json",
+   "text": "156",
+   "what": "optimized grids on which it met its test only from the closed-form start"
+  },
+  "OptimumProjectedNone": {
+   "source": "results/grids/grids_*.json",
+   "text": "2",
+   "what": "optimized grids on which it met its test from no start"
+  },
+  "OptimumProjectedOther": {
+   "source": "results/grids/grids_*.json",
+   "text": "22",
+   "what": "optimized grids on which it met its test from another set of starts"
+  },
+  "OptimumStartsAgree": {
+   "source": "results/grids/grids_*.json",
+   "text": "132",
+   "what": "cases in which the three quasi-Newton runs agree to 1e-6 at every budget"
+  },
+  "OptimumStartsDiffer": {
+   "source": "results/grids/grids_*.json",
+   "text": "28",
+   "what": "cases in which they do not"
+  },
+  "OptimumStartsDifferFirst": {
+   "source": "results/grids/grids_*.json",
+   "text": "6",
+   "what": "cases of the first order step in which the three quasi-Newton runs do not agree"
+  },
+  "OptimumStartsDifferFirstEtaHalf": {
+   "source": "results/grids/grids_*.json",
+   "text": "3",
+   "what": "of these, on a target with one scale and eta = 0.5"
+  },
+  "OptimumStartsDifferFirstSeveral": {
+   "source": "results/grids/grids_*.json",
+   "text": "3",
+   "what": "of these, on a target with several scales"
+  },
+  "OptimumStartsDifferVEMidpoint": {
+   "source": "results/grids/grids_*.json",
+   "text": "18",
+   "what": "of these, on VE with the exponential midpoint rule"
+  },
+  "OptimumStartsSpreadMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "73933",
+   "what": "largest relative spread of the three quasi-Newton runs"
+  },
+  "OptimumUniqueCases": {
+   "source": "results/grids/grids_*.json",
+   "text": "48",
+   "what": "cases of the first order step with one scale and eta = 0 or eta = 1"
+  },
+  "OptimumUniqueStartsDiffer": {
+   "source": "results/grids/grids_*.json",
+   "text": "0",
+   "what": "of these, in which the three quasi-Newton runs do not agree"
+  },
+  "OptimumVariationFalls": {
+   "source": "results/grids/grids_*.json",
+   "text": "155",
+   "what": "cases in which the variation of the local contributions falls from each budget to the next"
+  },
+  "OptimumVariationFirstEtaZeroEight": {
+   "source": "results/grids/grids_*.json",
+   "text": "0.082",
+   "what": "median variation of the local contributions at the optimum, first order step, eta = 0, N = 8"
+  },
+  "OptimumVariationFirstEtaZeroSixteen": {
+   "source": "results/grids/grids_*.json",
+   "text": "0.041",
+   "what": "median variation of the local contributions at the optimum, first order step, eta = 0, N = 16"
+  },
+  "OptimumVariationFirstEtaZeroSixtyFour": {
+   "source": "results/grids/grids_*.json",
+   "text": "0.010",
+   "what": "median variation of the local contributions at the optimum, first order step, eta = 0, N = 64"
+  },
+  "OptimumVariationFirstEtaZeroThirtyTwo": {
+   "source": "results/grids/grids_*.json",
+   "text": "0.021",
+   "what": "median variation of the local contributions at the optimum, first order step, eta = 0, N = 32"
+  },
+  "OptimumVariationPerDoubling": {
+   "source": "results/grids/grids_*.json",
+   "text": "0.50",
+   "what": "median over cases and budgets of the variation at a budget divided by the variation at half that budget"
+  },
+  "SavedCases": {
+   "source": "results/grids/grids_*.json",
+   "text": "72",
+   "what": "held-out cases of the first order step (process, eta, measure, target)"
+  },
+  "SavedKMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "11.16",
+   "what": "largest over the held-out cases where it is reached: evaluations that the grid K needs for the error of the closed-form grid at 64 evaluations, divided by 64"
+  },
+  "SavedKMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "2.13",
+   "what": "smallest over the held-out cases: evaluations that the grid K needs for the error of the closed-form grid at 64 evaluations, divided by 64"
+  },
+  "SavedKNotReached": {
+   "source": "results/grids/grids_*.json",
+   "text": "2",
+   "what": "held-out cases in which the grid K does not reach that error with 1024 evaluations"
+  },
+  "SavedLMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "8.67",
+   "what": "largest over the held-out cases where it is reached: evaluations that the grid L needs for the error of the closed-form grid at 64 evaluations, divided by 64"
+  },
+  "SavedLMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.42",
+   "what": "smallest over the held-out cases: evaluations that the grid L needs for the error of the closed-form grid at 64 evaluations, divided by 64"
+  },
+  "SavedLNotReached": {
+   "source": "results/grids/grids_*.json",
+   "text": "0",
+   "what": "held-out cases in which the grid L does not reach that error with 1024 evaluations"
+  },
+  "SavedLOneScaleCases": {
+   "source": "results/grids/grids_*.json",
+   "text": "48",
+   "what": "held-out cases with one scale of the first order step (process, eta, measure, target)"
+  },
+  "SavedLOneScaleMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "8.67",
+   "what": "largest over the held-out cases with one scale: evaluations that the grid L needs for the error of the closed-form grid at 64 evaluations, divided by 64"
+  },
+  "SavedLOneScaleMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "2.08",
+   "what": "smallest over the held-out cases with one scale: evaluations that the grid L needs for the error of the closed-form grid at 64 evaluations, divided by 64"
+  },
+  "SavedLSeveralCases": {
+   "source": "results/grids/grids_*.json",
+   "text": "24",
+   "what": "held-out cases with several scales of the first order step (process, eta, measure, target)"
+  },
+  "SavedLSeveralMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "2.65",
+   "what": "largest over the held-out cases with several scales: evaluations that the grid L needs for the error of the closed-form grid at 64 evaluations, divided by 64"
+  },
+  "SavedLSeveralMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.42",
+   "what": "smallest over the held-out cases with several scales: evaluations that the grid L needs for the error of the closed-form grid at 64 evaluations, divided by 64"
+  },
+  "SavedUsNotReached": {
+   "source": "results/grids/grids_*.json",
+   "text": "58",
+   "what": "held-out cases in which the grid Us does not reach that error with 1024 evaluations"
+  },
+  "ScaleNarrowOnTwoScaleEtaHalf": {
+   "source": "results/grids/grids_*.json",
+   "text": "58.3",
+   "what": "largest ratio over processes and budgets of the Kullback-Leibler divergence on the grid optimized for G(0.03) to the optimum, target two-scale, eta = 0.5"
+  },
+  "ScaleNarrowOnTwoScaleEtaOne": {
+   "source": "results/grids/grids_*.json",
+   "text": "245",
+   "what": "largest ratio over processes and budgets of the Kullback-Leibler divergence on the grid optimized for G(0.03) to the optimum, target two-scale, eta = 1"
+  },
+  "ScaleNarrowOnTwoScaleEtaZero": {
+   "source": "results/grids/grids_*.json",
+   "text": "23.2",
+   "what": "largest ratio over processes and budgets of the Kullback-Leibler divergence on the grid optimized for G(0.03) to the optimum, target two-scale, eta = 0"
+  },
+  "ScaleWideOnNarrowEtaHalf": {
+   "source": "results/grids/grids_*.json",
+   "text": "834",
+   "what": "largest ratio over processes and budgets of the Kullback-Leibler divergence on the grid optimized for G(0.3) to the optimum, target G(0.005), eta = 0.5"
+  },
+  "ScaleWideOnNarrowEtaOne": {
+   "source": "results/grids/grids_*.json",
+   "text": "1532",
+   "what": "largest ratio over processes and budgets of the Kullback-Leibler divergence on the grid optimized for G(0.3) to the optimum, target G(0.005), eta = 1"
+  },
+  "ScaleWideOnNarrowEtaZero": {
+   "source": "results/grids/grids_*.json",
+   "text": "584",
+   "what": "largest ratio over processes and budgets of the Kullback-Leibler divergence on the grid optimized for G(0.3) to the optimum, target G(0.005), eta = 0"
+  },
+  "SeveralKSpectrumMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "9.78",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'K' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralKSpectrumMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "4.04",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'K' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralKTwoScaleMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "8.85",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'K' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "SeveralKTwoScaleMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "4.12",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'K' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "SeveralLSpectrumMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "4.06",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'L' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralLSpectrumMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "2.58",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'L' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralLTwoScaleMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "4.21",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'L' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "SeveralLTwoScaleMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.93",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'L' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "SeveralLawSpectrumMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.11",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'law' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralLawSpectrumMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.00",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'law' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralLawTwoScaleMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.18",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'law' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "SeveralLawTwoScaleMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.00",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'law' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "SeveralOneScaleSpectrumMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "2.28",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'law-one-scale' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralOneScaleSpectrumMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.24",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'law-one-scale' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralOneScaleTwoScaleMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "47.49",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'law-one-scale' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "SeveralOneScaleTwoScaleMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "4.17",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'law-one-scale' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "SeveralTangentBestSpectrumMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.26",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'tangent-best' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralTangentBestSpectrumMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.03",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'tangent-best' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralTangentBestTwoScaleMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "4.23",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'tangent-best' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "SeveralTangentBestTwoScaleMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.68",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'tangent-best' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "SeveralTangentTracesSpectrumMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.44",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'tangent-traces' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralTangentTracesSpectrumMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.06",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'tangent-traces' to the optimum over processes, eta and budgets, first order step, target spectrum"
+  },
+  "SeveralTangentTracesTwoScaleMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "6.11",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'tangent-traces' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "SeveralTangentTracesTwoScaleMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "2.99",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'tangent-traces' to the optimum over processes, eta and budgets, first order step, target two-scale"
+  },
+  "TangentBestOneScaleMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.59",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'tangent-best' to the optimum over processes and targets with one scale, first order step, eta = 1, N = 64"
+  },
+  "TangentBestOneScaleMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.16",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'tangent-best' to the optimum over processes and targets with one scale, first order step, eta = 1, N = 64"
+  },
+  "TangentTracesOneScaleMax": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.75",
+   "what": "largest ratio of the Kullback-Leibler divergence on the grid 'tangent-traces' to the optimum over processes and targets with one scale, first order step, eta = 1, N = 64"
+  },
+  "TangentTracesOneScaleMin": {
+   "source": "results/grids/grids_*.json",
+   "text": "1.45",
+   "what": "smallest ratio of the Kullback-Leibler divergence on the grid 'tangent-traces' to the optimum over processes and targets with one scale, first order step, eta = 1, N = 64"
+  },
+  "TimeAtOptimum": {
+   "source": "results/grids/time_variable.json and results/grids/exact_optimum.json",
+   "text": "1",
+   "what": "cases in which the iteration in t ends within 0.1 percent of the exact optimum"
+  },
+  "TimeCases": {
+   "source": "results/grids/time_variable.json",
+   "text": "16",
+   "what": "cases of the comparison of the two variables (process, eta, target, steps)"
+  },
+  "TimeCasesSixtyFour": {
+   "source": "results/grids/time_variable.json",
+   "text": "8",
+   "what": "cases with 64 steps"
+  },
+  "TimeLambdaAtOptimum": {
+   "source": "results/grids/time_variable.json and results/grids/exact_optimum.json",
+   "text": "8",
+   "what": "cases in which the iteration in lambda ends within 0.1 percent of the exact optimum"
+  },
+  "TimeLambdaNotMetSixtyFour": {
+   "source": "results/grids/time_variable.json",
+   "text": "8",
+   "what": "of these, in which the iteration in lambda did not meet its stopping test"
+  },
+  "TimeLambdaToOptimumAboveMin": {
+   "source": "results/grids/time_variable.json and results/grids/exact_optimum.json",
+   "text": "1.02",
+   "what": "smallest ratio of the value reached in lambda to the exact optimum among the cases that end above it"
+  },
+  "TimeLambdaToOptimumMax": {
+   "source": "results/grids/time_variable.json and results/grids/exact_optimum.json",
+   "text": "3.21",
+   "what": "largest ratio of the value reached in lambda to the exact optimum"
+  },
+  "TimeLambdaToOptimumNextMax": {
+   "source": "results/grids/time_variable.json and results/grids/exact_optimum.json",
+   "text": "1.19",
+   "what": "second largest ratio of the value reached in lambda to the exact optimum"
+  },
+  "TimeMetInTimeRatioMin": {
+   "source": "results/grids/time_variable.json",
+   "text": "14.58",
+   "what": "smallest ratio to the value reached in lambda among the cases in which the iteration in t met its test"
+  },
+  "TimeMetInTimeVE": {
+   "source": "results/grids/time_variable.json",
+   "text": "4",
+   "what": "cases in which the iteration in t met its stopping test, VE"
+  },
+  "TimeMetInTimeVP": {
+   "source": "results/grids/time_variable.json",
+   "text": "0",
+   "what": "cases in which the iteration in t met its stopping test, VP"
+  },
+  "TimeRatioMax": {
+   "source": "results/grids/time_variable.json",
+   "text": "856",
+   "what": "largest ratio of the value reached in t to the value reached in lambda"
+  },
+  "TimeRatioMin": {
+   "source": "results/grids/time_variable.json",
+   "text": "1.00",
+   "what": "smallest ratio of the value reached in t to the value reached in lambda"
+  },
+  "TimeToOptimumMax": {
+   "source": "results/grids/time_variable.json and results/grids/exact_optimum.json",
+   "text": "875",
+   "what": "largest ratio of the value reached in t to the exact optimum"
+  },
+  "TimeWorstInLambda": {
+   "source": "results/grids/time_variable.json",
+   "text": "0.0003155",
+   "what": "value reached in lambda in the same case (VE, eta = 0, G(0.03), 64 steps)"
+  },
+  "TimeWorstInTime": {
+   "source": "results/grids/time_variable.json",
+   "text": "0.2699",
+   "what": "value reached in t in the case with the largest ratio (VE, eta = 0, G(0.03), 64 steps)"
+  },
+  "WrongScaleCases": {
+   "source": "results/grids/scale_factor.json",
+   "text": "288",
+   "what": "cases of the grid built for a wrong width (process, eta, target, budget)"
+  },
+  "WrongScaleDoubleBelowL": {
+   "source": "results/grids/scale_factor.json",
+   "text": "288",
+   "what": "cases in which the grid built for 2 times the width has a smaller Kullback-Leibler divergence than grid L"
+  },
+  "WrongScaleDoubleLossMax": {
+   "source": "results/grids/scale_factor.json",
+   "text": "1.80",
+   "what": "largest Kullback-Leibler divergence on the closed-form grid built for 2 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleDoubleLossMin": {
+   "source": "results/grids/scale_factor.json",
+   "text": "1.04",
+   "what": "smallest Kullback-Leibler divergence on the closed-form grid built for 2 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleDoubleToLMaxKl": {
+   "source": "results/grids/scale_factor.json",
+   "text": "0.41",
+   "what": "largest ratio of the Kullback-Leibler on the closed-form grid built for 2 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleDoubleToLMaxWtwo": {
+   "source": "results/grids/scale_factor.json",
+   "text": "0.65",
+   "what": "largest ratio of the Wasserstein-2 on the closed-form grid built for 2 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleFourfoldBelowL": {
+   "source": "results/grids/scale_factor.json",
+   "text": "269",
+   "what": "cases in which the grid built for 4 times the width has a smaller Kullback-Leibler divergence than grid L"
+  },
+  "WrongScaleFourfoldLossMax": {
+   "source": "results/grids/scale_factor.json",
+   "text": "5.92",
+   "what": "largest Kullback-Leibler divergence on the closed-form grid built for 4 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleFourfoldLossMin": {
+   "source": "results/grids/scale_factor.json",
+   "text": "1.40",
+   "what": "smallest Kullback-Leibler divergence on the closed-form grid built for 4 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleFourfoldToLMaxKl": {
+   "source": "results/grids/scale_factor.json",
+   "text": "1.14",
+   "what": "largest ratio of the Kullback-Leibler on the closed-form grid built for 4 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleFourfoldToLMaxWtwo": {
+   "source": "results/grids/scale_factor.json",
+   "text": "1.07",
+   "what": "largest ratio of the Wasserstein-2 on the closed-form grid built for 4 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleHalfBelowL": {
+   "source": "results/grids/scale_factor.json",
+   "text": "288",
+   "what": "cases in which the grid built for 0.5 times the width has a smaller Kullback-Leibler divergence than grid L"
+  },
+  "WrongScaleHalfLossMax": {
+   "source": "results/grids/scale_factor.json",
+   "text": "2.51",
+   "what": "largest Kullback-Leibler divergence on the closed-form grid built for 0.5 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleHalfLossMin": {
+   "source": "results/grids/scale_factor.json",
+   "text": "1.00",
+   "what": "smallest Kullback-Leibler divergence on the closed-form grid built for 0.5 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleHalfToLMaxKl": {
+   "source": "results/grids/scale_factor.json",
+   "text": "0.53",
+   "what": "largest ratio of the Kullback-Leibler on the closed-form grid built for 0.5 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleHalfToLMaxWtwo": {
+   "source": "results/grids/scale_factor.json",
+   "text": "0.75",
+   "what": "largest ratio of the Wasserstein-2 on the closed-form grid built for 0.5 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleQuarterBelowL": {
+   "source": "results/grids/scale_factor.json",
+   "text": "196",
+   "what": "cases in which the grid built for 0.25 times the width has a smaller Kullback-Leibler divergence than grid L"
+  },
+  "WrongScaleQuarterLossMax": {
+   "source": "results/grids/scale_factor.json",
+   "text": "19.00",
+   "what": "largest Kullback-Leibler divergence on the closed-form grid built for 0.25 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleQuarterLossMin": {
+   "source": "results/grids/scale_factor.json",
+   "text": "1.01",
+   "what": "smallest Kullback-Leibler divergence on the closed-form grid built for 0.25 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleQuarterToLMaxKl": {
+   "source": "results/grids/scale_factor.json",
+   "text": "2.64",
+   "what": "largest ratio of the Kullback-Leibler on the closed-form grid built for 0.25 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleQuarterToLMaxWtwo": {
+   "source": "results/grids/scale_factor.json",
+   "text": "1.62",
+   "what": "largest ratio of the Wasserstein-2 on the closed-form grid built for 0.25 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleTargets": {
+   "source": "results/grids/scale_factor.json",
+   "text": "6",
+   "what": "Gaussian targets with one scale on which a grid built for a wrong width is used"
+  },
+  "WrongScaleTenfoldBelowL": {
+   "source": "results/grids/scale_factor.json",
+   "text": "26",
+   "what": "cases in which the grid built for 10 times the width has a smaller Kullback-Leibler divergence than grid L"
+  },
+  "WrongScaleTenfoldLossMax": {
+   "source": "results/grids/scale_factor.json",
+   "text": "35.87",
+   "what": "largest Kullback-Leibler divergence on the closed-form grid built for 10 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleTenfoldLossMin": {
+   "source": "results/grids/scale_factor.json",
+   "text": "4.31",
+   "what": "smallest Kullback-Leibler divergence on the closed-form grid built for 10 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleTenfoldToLMaxKl": {
+   "source": "results/grids/scale_factor.json",
+   "text": "6.00",
+   "what": "largest ratio of the Kullback-Leibler on the closed-form grid built for 10 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleTenfoldToLMaxWtwo": {
+   "source": "results/grids/scale_factor.json",
+   "text": "2.45",
+   "what": "largest ratio of the Wasserstein-2 on the closed-form grid built for 10 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleTenthBelowL": {
+   "source": "results/grids/scale_factor.json",
+   "text": "112",
+   "what": "cases in which the grid built for 0.1 times the width has a smaller Kullback-Leibler divergence than grid L"
+  },
+  "WrongScaleTenthLossMax": {
+   "source": "results/grids/scale_factor.json",
+   "text": "545",
+   "what": "largest Kullback-Leibler divergence on the closed-form grid built for 0.1 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleTenthLossMin": {
+   "source": "results/grids/scale_factor.json",
+   "text": "1.01",
+   "what": "smallest Kullback-Leibler divergence on the closed-form grid built for 0.1 times the width of the data, divided by that on the grid built for the right width, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleTenthToLMaxKl": {
+   "source": "results/grids/scale_factor.json",
+   "text": "75.57",
+   "what": "largest ratio of the Kullback-Leibler on the closed-form grid built for 0.1 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  },
+  "WrongScaleTenthToLMaxWtwo": {
+   "source": "results/grids/scale_factor.json",
+   "text": "8.63",
+   "what": "largest ratio of the Wasserstein-2 on the closed-form grid built for 0.1 times the width of the data to that on grid L, over the forward processes, the values of eta, the Gaussian targets with one scale and the budgets"
+  }
+ }
+}

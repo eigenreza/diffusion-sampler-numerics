@@ -1,0 +1,38 @@
+{
+ "sha256": {
+  "findings/grids.json": "8b136754bf6df96c4eb8b0f5f75a5995ceab21f639a623c731e44cc1d8890498",
+  "findings/order.json": "ed2be801969e3a88b5db36acea228db253dd374b589cadffd39a466f97773e4d",
+  "grids/adaptive.json": "25f21bf10e6f0bcb83642ab99cbd74832ca2560c48bbffd5bdfc0142d0711a23",
+  "grids/exact_optimum.json": "1243b904c870cf089c5e034bd4dc0966138437b1dec0dcde4af5d33d6ef54436",
+  "grids/grid_summary.json": "086a3446ec9edc9cab8c8f546298c2517f9789367cd6817fffcce8cd91434860",
+  "grids/grids_mixtures.json": "156021cfc85695d5c91ef7c7f0840d00265391eec4f2cb8ce3be7d42167e1f91",
+  "grids/grids_ve.json": "450292cd05c5e70ec7b32602c85238a367ebaacbead7c4df52937a3a4157761f",
+  "grids/grids_vp.json": "3ed830f91ed5becbab4bbc5bbd38ff0049fbe63dd577afcffcb52b41a7894b0c",
+  "grids/scale_factor.json": "e292d6ad1e18bb985277ccced67be0897689159b7daadfbfd794f58ac648c937",
+  "grids/time_variable.json": "de6454ff9a09b7efa3b09a8afd3fc096e422cd5056887c971400122f949d1681",
+  "order/dial_ve_eta0.json": "15f9f0f7e88c8a56b8f9b6721a6966193283c4a16287d2c2d72fe5293f8035a1",
+  "order/dial_ve_eta1.json": "b412b3599e698a75d594ecfc265fdebb3027145dcd8e6d504d1dd6a843c9eadb",
+  "order/dial_vp_eta0.json": "ae26d96f5b56bbf6d89aec4d9528e3247594f95f45f2a84962ccca17cfec1a40",
+  "order/dial_vp_eta1.json": "04bdb5d5724964211636fb906bace4a0ef882d281537b54582c1afb9c725a77a",
+  "order/gaussian_orders.json": "d1ffecbc9b11e36872b271653b2c43df8d32a53ec3f0027a11dcd47869f0b2bc",
+  "order/mixture_monte_carlo.json": "39246ba17831c2e31b16e92d5fc76867dab9627be8ce12be7d0b3b545157ed33",
+  "order/mixture_orders.json": "4d2a07a9c853be2dae70040653f44d6bf8fed7e2d391137213c53363299fba69",
+  "order/mixtures_ve_eta0.json": "6d6765326b2448a219be2bc44be0a8f3ce2c36c7bda7ff82e1934a12763287cd",
+  "order/mixtures_ve_eta1.json": "223ca3a7ef993102851c8a223a394f8c43dbe673a6eb31a5057acb2b51bd42ef",
+  "order/mixtures_vp_eta0.json": "26727e0abb7ffb4e8545994014246525b5d32f0f8179baa5cb3ee20fa02bdd2b",
+  "order/mixtures_vp_eta1.json": "ff15f0fb14f662f1d767061aa4c6856f067b194ad7adb19ef7053eefad88492a",
+  "order/stopping_ve_eta0.json": "04d35af98f7f62758ad10068734044e7b001ff3cd5a16faf0f6660eca38414d3",
+  "order/stopping_ve_eta1.json": "82747fad465328cfd53df9141ebedd383439d4c6b12502acba0ab42c2183fc3c",
+  "order/stopping_vp_eta0.json": "0788b30cf92146e4fd7c335d38e37e14c2109675c6636b9ec3dec5352247359e",
+  "order/stopping_vp_eta1.json": "6592c22d536191c07d76f0848d5ce36a2bad66a2bd6fe68e6652ba0d3c3470f2",
+  "validation/strong.json": "2f86832e717017afe882dec4a80b54dcc0f32fe3623e73afd17c859747aa5434",
+  "validation/weak_linear.json": "022f062808e9434532772a02df6e6f8160bad11cf25ce73330bbe71fb1078b90",
+  "validation/weak_mixture.json": "05248f747c362984e3a3e09443e4db846eda9c10e435ae627e579b3f47591ee7"
+ },
+ "software": {
+  "matplotlib": "3.11.2",
+  "numpy": "2.4.6",
+  "python": "3.11.2",
+  "scipy": "1.17.1"
+ }
+}
