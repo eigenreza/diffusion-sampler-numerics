@@ -4,6 +4,8 @@ This project studies the samplers of diffusion models as numerical methods for d
 It finds which pairs of sampler and time grid keep their order of convergence when the data become narrow and the stopping time becomes small.
 It also asks where the points of the time grid should go when the number of score evaluations is fixed.
 
+The demo runs at [diffusion-sampler-numerics.streamlit.app](https://diffusion-sampler-numerics.streamlit.app).
+
 Author: Reza Azad Gholami
 
 ## Papers
@@ -137,7 +139,7 @@ Each step also runs alone, and `python tasks.py --help` lists the steps.
 ## Demo
 
 The demo runs in the browser and has four pages.
-The first page runs a sampler on a one-dimensional mixture and shows the cloud of samples at every step.
+The first page runs a sampler on a two-dimensional mixture and shows the cloud of samples at every step.
 You choose the method, the time grid, the number of steps and the amount of noise.
 The second page draws the error of every sampler against its cost on a Gaussian target, from the result files, and adds a run of your own as a point.
 The third page draws five time grids on one time axis and gives their errors at the same number of steps.
